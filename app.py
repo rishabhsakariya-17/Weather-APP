@@ -1,14 +1,23 @@
 import os
+
 import streamlit as st
 import requests
-from dotenv import load_dotenv
 
-load_dotenv()
+try:
+    from dotenv import load_dotenv
+
+    load_dotenv()
+except ModuleNotFoundError:
+    pass
+
 st.set_page_config(page_title="Weather App", page_icon="❤️")
 
-API_KEY = os.getenv("OPENWEATHER_API_KEY")
+API_KEY = st.secrets.get("OPENWEATHER_API_KEY") or os.getenv("OPENWEATHER_API_KEY")
 if not API_KEY:
-    st.error("OPENWEATHER_API_KEY is not set. Add it to the .env file.")
+    st.error(
+        "OPENWEATHER_API_KEY is not set. Add it to Streamlit Cloud secrets "
+        "or to your local .env file."
+    )
     st.stop()
 
 st.title("Weather App ⛅")
