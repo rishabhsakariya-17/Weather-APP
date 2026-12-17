@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 
 st.set_page_config(page_title="Weather App", page_icon="❤️")
 
-API_KEY = 
+API_KEY = "1c8b7de43bb6c1946a39128afea73be2"
 
 st.title("Weather App ⛅")
 st.write("Welcome to the Weather App! This app allows you to check the current weather conditions for any city")
