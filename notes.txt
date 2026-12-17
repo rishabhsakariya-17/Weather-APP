@@ -1,0 +1,16 @@
+https://api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}
+
+/users => API Endpoint
+/2 => Path Parameter
+
+
+1c8b7de43bb6c1946a39128afea73be2
+
+https://api.jsonplaceholder.typicode.com/users/2
+
+https://api.openweathermap.org/data/2.5/weather?q=mumbai&appid=1c8b7de43bb6c1946a39128afea73be2&unit=metric
+
+=> virtual environment  => python -m venv myenv for creat the virtual environment folder and myenv is folder name
+                        => now for activate the virtual environment .\myenv\Scripts\activate 
+                        => install library
+how to call api?    
